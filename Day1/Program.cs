@@ -16,9 +16,13 @@ internal static class Program
 
         var ordered = counter.OrderBy(e => e.Value).Reverse();
 
-        foreach (var entry in ordered)
-            Console.WriteLine($"{entry.Key}: {entry.Value}");
+        //foreach (var entry in ordered)
+        //    Console.WriteLine($"{entry.Key}: {entry.Value}");
 
-        Console.WriteLine("Solution: " + ordered.ElementAt(0).Key * ordered.ElementAt(1).Key * ordered.ElementAt(2).Key);
+        Console.WriteLine("Product of most common: " + (ordered.ElementAt(0).Key * ordered.ElementAt(1).Key * ordered.ElementAt(2).Key));
+
+        int length = ordered.Count();
+
+        Console.WriteLine("Product of least common: " + (ordered.ElementAt(length - 1).Key * ordered.ElementAt(length - 2).Key * ordered.ElementAt(length - 3).Key));
     }
 }
