@@ -4,7 +4,7 @@ internal static class Program
     {
         IEnumerable<int> inputs = File.ReadAllText("Input.txt").Split('\n').Where(s => s != string.Empty).Select(n => int.Parse(n));
 
-        Dictionary<int, int> counter = new();
+        Dictionary<int, int> counter = [];
 
         foreach (int input in inputs)
         {
